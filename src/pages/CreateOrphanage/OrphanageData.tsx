@@ -37,16 +37,6 @@ export default function OrphanageData() {
   const [images, setImages] = useState<string[]>([]);
 
   async function handleCreateOrphanage() {
-    console.log({
-      name,
-      about,
-      latitude,
-      longitude,
-      instructions,
-      opening_hours,
-      open_on_weekends,
-    });
-
     const data = new FormData();
 
     data.append("name", name);
